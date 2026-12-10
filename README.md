@@ -1,2 +1,2 @@
-# codiing_interview_test
+# codiing-interview-test
 practice live code interview with ai
