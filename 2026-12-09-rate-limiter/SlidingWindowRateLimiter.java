@@ -13,10 +13,12 @@ public class SlidingWindowRateLimiter implements RateLimiter {
     public boolean allow(String userId, long timestamp) {
         Deque<Long> q = requests.computeIfAbsent(userId, k -> new ArrayDeque<>());
         long validTime = timestamp - 1000;
+        
         while(!q.isEmtpy()){
-            if(q.peek() <= validTime) {
-                q.poll();
+            if(q.peek() > validTime) {
+                break;
             }    
+            q.poll();
         }
         
         if(q.size() < limit) {
