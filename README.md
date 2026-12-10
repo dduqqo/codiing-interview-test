@@ -1,2 +1,18 @@
-# codiing-interview-test
-practice live code interview with ai
+# Coding Interview Practice
+
+Java 백엔드 라이브 코딩테스트와 과제형 대비 학습 기록입니다.
+문제마다 스펙 확인 과정, 풀이 중 실수, 꼬리 질문 답변을 함께 남깁니다.
+
+## 기록
+
+| 날짜 | 문제 | 유형 | 핵심 키워드 |
+|---|---|---|---|
+| 2026-12-09 | [Rate Limiter](./2026-12-09-rate-limiter) | 라이브 · 실무형 구현 | 슬라이딩 윈도우, Deque, ConcurrentHashMap, Redis Sorted Set |
+
+## 기록 방식
+
+1. **스펙 확인:** 코드 전에 면접관에게 한 질문과 답
+2. **접근법:** 자료구조, 처리 순서, 복잡도
+3. **풀이 과정과 실수:** 틀린 시도와 원인을 숨기지 않고 기록
+4. **꼬리 질문:** 첫 답변과 보완한 답변을 나눠서 기록
+5. **회고:** 다음에 다르게 할 것
